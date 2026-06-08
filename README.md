@@ -11,3 +11,7 @@
 - `GET /health`
 - `GET /api/changelog`
 - `GET /api/status`
+## Status endpoint
+
+Endpoint `GET /api/status` повертає короткий стан сервісу MusicLib.
+
